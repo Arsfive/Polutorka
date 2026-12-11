@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAZ-AA “One-and-a-Half”</title>
+    <link rel="stylesheet" href="normalize.css">
+    <link rel="stylesheet" href="font.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.png">
+    <script defer src="https://cdn.jsdelivr.net/npm/js-confetti@latest/dist/js-confetti.browser.js"></script>
+    <script defer src="script.js"></script>
+</head>
+<body>
+   <header class="header">
+        <div class="header__nav">
+            <a class="brand" href="enindex.html">
+                <img src="logo.png" alt="GAZ emblem">GAZ-AA
+                <span>/ THE ONE-AND-A-HALF</span>
+            </a>
+            <input type="checkbox" id="burger-toggle" class="burger-toggle">
+            <label for="burger-toggle" class="burger" aria-label="Open menu"><span></span><span></span><span></span></label>
+            <nav class="menu" aria-label="Main navigation">
+                <a href="enindex.html" class="active">home</a>
+                <a href="enhistory.html">history</a>
+                <a href="engalary.html">gallery</a>
+                <a href="enabout.html">about</a>
+            </nav>
+            <a aria-label="Переключить на русский" class="language-switch" href="index.html" lang="ru">Русский</a>
+        </div>
+    </header>
+    <main>
+        <section class="previev">
+            <video class="previev__video" autoplay muted loop playsinline preload="metadata" poster="gaz-aa-outside.jpg" aria-hidden="true">
+                <source src="backgroundvideo.mp4" type="video/mp4">
+            </video>
+            <div class="previev__block">
+                <p class="zagolovok">War hero · 1932 -> 1950</p>
+                <h1>The legendary<br>“One-and-a-Half”</h1>
+                <p>The GAZ-AA was the first mass-produced Soviet truck, and the whole country rode on it. It became a symbol of a hard era and a reliable helper on both front-line and peacetime roads.</p>
+                <a class="button" href="enhistory.html">Read the history</a>
+                <a class="button secondary" href="engalary.html">View the gallery</a>
+            </div>
+        </section>
+        <section class="container">
+            <div class="stats">
+                <div class="stats__stat">
+                    <strong>1.5 t</strong>
+                    <p>payload capacity</p>
+                </div>
+                <div class="stats__stat">
+                    <strong>1932</strong>
+                    <p>start of mass production</p>
+                </div>
+                <div class="stats__stat">
+                    <strong>40 hp</strong>
+                    <p>GAZ-AA engine power</p>
+                </div>
+                <div class="stats__stat">
+                    <strong>1950</strong>
+                    <p>end of production</p>
+                </div>
+            </div>
+        </section>
+        <section class="container">
+            <section class="cards">
+                <div class="cards__card">
+                    <img src="history-road.jpg" alt="The Road of Life">
+                    <h3>HISTORY</h3>
+                    <p>How the GAZ-AA was created and where it was used</p>
+                    <a class="button" href="enhistory.html">open</a>
+                </div>
+                <div class="cards__card">
+                    <img src="WW2Polutorka.jpg" alt="Photo from the gallery">
+                    <h3>GALLERY</h3>
+                    <p>A 3D model of the museum exhibition and photos</p>
+                    <a class="button" href="engalary.html">open</a>
+                </div>
+                <div class="cards__card">
+                    <img src="museum-car.jpg" alt="Project photo">
+                    <h3>ABOUT</h3>
+                    <p>The project's goal and contact information</p>
+                    <a class="button" href="enabout.html">open</a>
+                </div>
+            </section>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <span>GAZ-AA “THE ONE-AND-A-HALF”</span>
+        <span>GROUP 26-IST-2 · ARSENIY IGOREVICH VASILENKO</span>
+    </footer>
+</body>
+</html>

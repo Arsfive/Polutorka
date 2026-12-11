@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About the Project</title>
+    <link rel="stylesheet" href="normalize.css">
+    <link rel="stylesheet" href="font.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.png">
+    <script defer src="script.js"></script>
+</head>
+<body>
+   <header class="header">
+        <div class="header__nav">
+            <a class="brand" href="enindex.html">
+                <img src="logo.png" alt="GAZ emblem">GAZ-AA
+                <span>/ THE ONE-AND-A-HALF</span>
+            </a>
+            <input type="checkbox" id="burger-toggle" class="burger-toggle">
+            <label for="burger-toggle" class="burger" aria-label="Open menu"><span></span><span></span><span></span></label>
+            <nav class="menu" aria-label="Main navigation">
+                <a href="enindex.html">home</a>
+                <a href="enhistory.html">history</a>
+                <a href="engalary.html">gallery</a>
+                <a href="enabout.html" class="active">about</a>
+            </nav>
+            <a aria-label="Переключить на русский" class="language-switch" href="about.html" lang="ru">Русский</a>
+        </div>
+    </header>
+    <main class="container">
+        <h1 class="page-title">ABOUT THE PROJECT</h1>
+        <div class="about">
+            <section class="about__panel">
+                <h2>Why this website was created</h2>
+                <p>This project is dedicated to the GAZ-AA, the legendary Soviet truck known as the “One-and-a-Half”. Its goal is to bring together the key facts about the truck's history in one place, show its importance for the country and preserve the memory of this vehicle.</p>
+                <strong>PROJECT AUTHOR</strong>
+                <ul class="panel__dev">
+                    <li>Arseniy Igorevich Vasilenko</li>
+                    <li>Group 26-IST-2</li>
+                </ul>
+                <strong>CONTACT INFORMATION</strong>
+                <ul class="panel__dev">
+                    <li>Email: arsvas3000@gmail.com</li>
+                    <li>Phone: +79063679008</li>
+                </ul>
+                <strong>SOURCES</strong>
+                <ul class="panel__dev">
+                    <li><a href="https://youtu.be/Mlr62HoKG4s?si=s5LhPP7xXXiZL5tM">Background video</a></li>
+                    <li><a href="https://m.vk.ru/wall-1421483_50943?ysclid=mxhqhba0ic13041495">Paderin I. “Polutorka: The History of the GAZ-AA in Many Versions and Photographs” (in Russian)</a></li>
+                    <li><a href="https://meshok.net/item/321626841_Книга_Полуторка_Р_Одиноков_1998_г_Сигнальный_экземпляр?ysclid=mxhqfjobqj901185269">Odinokov R. “Polutorka” (in Russian)</a></li>
+                    <li><a href="https://reallib.org/reader?file=626322">Karyagin A. “GAZ Vehicles (Models A and AA)” (in Russian)</a></li>
+                    <li><a href="https://en.wikipedia.org/wiki/GAZ-AA">Wikipedia</a></li>
+                    <li><a href="https://github.com/loonywizard/js-confetti">JS library</a></li>
+                </ul>
+            </section>
+            <section class="about__panel">
+                <p class="zagolovok">Where to see the “One-and-a-Half”</p>
+                <h2>GAZ History Museum</h2>
+                <p>25 Lenina Avenue, Nizhny Novgorod</p>
+                <iframe class="map-frame" title="Map of the GAZ History Museum" src="https://makemap.2gis.ru/widget?data=eJw1j9FOgzAUht_leEuWlkIdJF4oi8SFmKEXTs0uCBxntVBSinEjvLtnJfaq-b-ev9-ZwNgGLTY5mhadVThA-j6BO_UIKdxj5UaLEEBvTY_WeU5YOX3hbHt-OiaZYMW-HJ835fiY37HXovxx-S0rvsox25TfSVaybX1DJQ0OtVW9U6ajYQpqo42l6xUL1_wjpOT80DX4Cyln_2cO4LjInfzXi9nOqM75BlpAdZXz4pFYrRMRCRHEchXGUSzDA82rBtKQ83A-BNBW_c4ManGYQFcO0uVxxCWPeMxlLAPQF-zrIpYIJqQkwMnPmJbsrqmVdjFav3wi6jefOjvi_Ad0j2bS" loading="lazy" allowfullscreen></iframe>
+                <p class="muted">Before visiting, please check the current opening hours and admission rules on the museum's official website.</p>
+                <a class="button" href="https://museum.gaz.ru/" target="_blank" rel="noopener">Museum website</a>
+            </section>
+        </div>
+
+        <section class="about__panel panel-spaced">
+            <h2>Feedback</h2>
+            <p class="muted">Here you can leave a review of the website,
+                as well as share your suggestions and wishes.</p>
+            <form class="contact-form" id="feedback-form" action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="22d460d2-aa95-4b01-bfcd-154871e5cff2">
+                <label for="user-name">Your name
+                    <input id="user-name" name="name" type="text" placeholder="For example, Alex" required minlength="2">
+                </label>
+                <label for="user-email">Email
+                    <input id="user-email" name="email" type="email" placeholder="name@example.com" required>
+                </label>
+                <div class="form-group">
+                    <label for="feedback-subject">Subject:</label>
+                    <select id="feedback-subject" name="subject" required>
+                        <option value="" disabled selected>Choose a subject</option>
+                        <option value="question">Question about the project</option>
+                        <option value="error">Report an error</option>
+                        <option value="suggestion">Suggestion</option>
+                        <option value="cooperation">Collaboration</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <label for="user-message">Message
+                    <textarea id="user-message" name="message" placeholder="Write your message..." required minlength="5"></textarea>
+                </label>
+                <div><button class="button" type="submit">Send message</button></div>
+                <p class="form-message" id="feedback-status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <span>GAZ-AA “THE ONE-AND-A-HALF”</span>
+        <span>GROUP 26-IST-2 · ARSENIY IGOREVICH VASILENKO</span>
+    </footer>
+</body>
+</html>
