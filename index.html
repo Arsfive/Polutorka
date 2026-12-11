@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/normalize.css">
+    <link rel="stylesheet" href="/css/font.css">
+    <script src="/js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/js-confetti@latest/dist/js-confetti.browser.js"></script>
+    <title></title>
+</head>
+<body>
+   <header class="header">
+        <div class="header__nav">
+            <a class="brand" href="/index.html">
+                <img src="/media/images/logo.png" alt="Эмблема ГАЗ">ГАЗ-АА 
+                <span>/ ПОЛУТОРКА</span>
+            </a>
+            <input type="checkbox" id="burger-toggle" class="burger-toggle">
+            <label for="burger-toggle" class="burger" aria-label="Открыть меню"><span></span><span></span><span></span></label>
+            <nav class="menu" aria-label="Главная навигация">
+                <a href="/index.html" class="active">главная</a> 
+                <a href="/html5/history.html">история</a> 
+                <a href="/html5/galary.html" >галерея</a> 
+                <a href="/html5/about.html">о проекте</a>
+            </nav>
+            <a aria-label="Switch to English" class="language-switch" href="/html5/en/index.html" lang="en">English</a>
+        </div>
+    </header>
+    <main> 
+        <section class="previev" > 
+            <video class="previev__video" autoplay muted loop playsinline preload="metadata" poster="assets/images/gaz-aa-outside.jpg" aria-hidden="true">
+                <source src="/media/backgroundvideo.mp4" type="video/mp4">
+            </video>
+            <div class="previev__block">
+                <p class="zagolovok">Герой ВОВ - 1932 -> 1950</p>
+                <h1>Легендарная<br>«Полуторка»</h1>
+                <p>ГАЗ-АА - первый массовый советский грузовик, на котором ехала вся страна. Машина стала символом трудной эпохи и надёжным помощником на фронтовых и мирных дорогах.</p>
+                <a class="button" href="history.html">Читать историю</a>
+                <a class="button secondary" href="gallery.html">Смотреть галерею</a>
+            </div>        
+        </section>
+        <section class="container">
+            <div class="stats"> 
+                <div class="stats__stat">
+                    <strong>1.5 т</strong>
+                    <p>грузоподъёмность</p>
+                </div>
+                <div class="stats__stat">
+                    <strong>1932</strong>
+                    <p>начало серийного выпуска</p>
+                </div>
+                <div class="stats__stat">
+                    <strong>40 л.с</strong>
+                    <p>мощность двигателя ГАЗ-АА</p>
+                </div>
+                <div class="stats__stat">
+                    <strong>1950</strong>
+                    <p>завершение производства</p>
+                </div>
+            </div>
+        </section>
+        <section class="container">
+            <section class="cards">
+                <div class="cards__card">
+                    <img src="/media/images/history-road.jpg" alt="Фото дорога жизни"> 
+                    <h3>ИСТОРИЯ</h3> 
+                    <p>Как создавали и где использовали ГАЗ-АА</p> 
+                    <a class="button" href="/html5/history.html">открыть</a>
+                </div>
+                <div class="cards__card">
+                    <img src="/media/images/WW2Polutorka.jpg" alt="Фото из галереи"> 
+                    <h3>ГАЛЕРЕЯ</h3> 
+                    <p>3D модель музейной экспозиции и фото</p> 
+                    <a class="button" href="/html5/galary.html">открыть</a>
+                </div>
+                <div class="cards__card">
+                    <img src="/media/images/museum-car.jpg" alt="Фото проекта">
+                    <h3>О ПРОЕКТЕ</h3>
+                    <p>Цель проекта и контактная информация</p>
+                    <a class="button" href="/html5/about.html">открыть</a>
+                </div>
+            </section>
+        </section>
+    </main>
+    <footer class="site-footer"> 
+        <span>ГАЗ-АА “ПОЛУТОРКА”</span> 
+        <span>26-ИСТ-2 ВАСИЛЕНКО АРСЕНИЙ ИГОРЕВИЧ</span> 
+    </footer>
+</body>
+</html>
